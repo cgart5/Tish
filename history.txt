@@ -1,0 +1,32 @@
+-i
+hello
+goodbye
+history
+ps
+cwd 32979
+cwd 32898
+state 32898
+state 3178
+pstate 31378
+parent 31378
+size 31378
+lines
+lastcom
+maxprocesses
+pagesize
+tishtime
+help
+hedsfkl
+adsflkhjasdf\
+history
+tishtime
+tishtime
+tishtime
+hello
+history
+goodbye
+ps -u cgartner
+tishtime
+tishtime
+maxprocesses
+help
